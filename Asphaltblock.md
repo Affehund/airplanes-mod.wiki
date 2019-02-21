@@ -2,7 +2,7 @@ Der Asphaltblock ist essenziell für den Bau von Flughäfen und anderen Struktur
 
 ## Crafting:
 Der Asphaltblock wird so gecraftet:
-[...][...][...]
-[...][...][...]
-[...][...][...]
+_[...][...][...]_
+_[...][...][...]_
+_[...][...][...]_
 
