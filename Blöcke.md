@@ -1,3 +1,0 @@
-Asphaltblock
-Bauxiterz
-Kupfererz
