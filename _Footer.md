@@ -1,2 +1,2 @@
-# Willkommen!
-Die Airplanes Mod ist eine Mod für Flugzeugenthusiasten. Wir bauen komplexe und hochwertige Flugzeuge für höchste Minecraft-Ansprüche :p
+# Hey!
+Danke, dass du unsere Mod ausgewählt hast! Schau dich doch ein wenig im Wiki um, oder downloade unsere Mod [bald verfügbar]!
