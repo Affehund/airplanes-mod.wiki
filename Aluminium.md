@@ -1,0 +1,3 @@
+Aluminiumbarren
+Aluminiumplatte
+Aluminiumstange 
