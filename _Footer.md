@@ -1,2 +1,10 @@
-# Hey!
-Danke, dass du unsere Mod ausgewählt hast! Schau dich doch ein wenig im Wiki um, oder downloade unsere Mod [bald verfügbar]!
+### **Airplanes Mod Wiki**
+
+Welcome to our wiki.
+Herr you will find many pages of all the stuff in our mod.
+
+Blocks
+Items
+Airplanes
+Machines
+
