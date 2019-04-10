@@ -1,3 +1,0 @@
-Kupferbarren
-Kupferplatte
-Kupferstange 
