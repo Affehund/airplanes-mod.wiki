@@ -1,1 +1,0 @@
-Treibstoff wird mithilfe einer Raffinerie gewonnen, die mit einer Ölpumpe verbunden ist, die über Öl steht. In der Raffinerie muss der Turm auf 1500 Grad Celsius angewärmt sein, um als Crackingprodukt Treibstoff zu gewinnen. Die Abfallprodukte (Schmiermittel) werden im Flugzeugbau eingesetzt.
