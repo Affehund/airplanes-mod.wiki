@@ -1,3 +1,0 @@
-Aluminiumbarren -> Bauxiterz
-Aluminiumplatte
-Aluminiumstange 
