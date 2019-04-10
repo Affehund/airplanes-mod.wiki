@@ -1,6 +1,6 @@
 ### **Airplanes Mod Wiki**
 
-# Welcome to our wiki.
+**Welcome to our wiki!**
 Here you will find many pages of all the stuff in our mod.
 
 * [Airplanes](https://github.com/Affehund/airplanesmod/wiki/Airplanes)
