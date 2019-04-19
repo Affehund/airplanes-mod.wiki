@@ -1,4 +1,6 @@
 ### **Machines**
 All the machines in our mod:
 
-* 1
+* Airplanes Builder 
+* Electronics Assets Multiblock Machine 
+* Refinery
