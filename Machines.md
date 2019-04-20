@@ -2,5 +2,5 @@
 All the machines in our mod:
 
 * Airplanes Builder 
-* Electronics Assets Multiblock Machine 
+* Electronics Assemble Multiblock Machine 
 * Refinery
