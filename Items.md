@@ -28,22 +28,9 @@ Most of the items are in the oredictionary, especially the materials and the gea
 * Steel Rod 
 * Tin Ingot 
 * Tin Nugget 
+3.) Technical Items
+* Circuit Boards:
+* CPUs/Processors:
+* Gears
 
-3.) Circuit Boards:
-* Diamond Circuit Board
-* Golden Circuit Board 
-* Iron Circuit Board
-
-
-4.) CPUs/Processors:
-* Diamond CPU 
-* Golden CPU
-* Iron CPU
-
-5.) Gears:
-* Diamond Gear
-* Golden Gear
-* Iron Gear 
-* Stone Gear
-* Wooden Gear
 
