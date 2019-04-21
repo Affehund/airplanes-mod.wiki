@@ -1,6 +1,7 @@
 ### **Blocks**
 All the blocks in our mod:
 
+* [Airplanes Builder Block](https://github.com/Affehund/airplanesmod/wiki/Airplanes-Builder-Block)
 * [Aluminum Block](https://github.com/Affehund/airplanesmod/wiki/Aluminum-Block)
 * [Aluminum Coil](https://github.com/Affehund/airplanesmod/wiki/Aluminum-Coil) 
 * [Asphalt Block](https://github.com/Affehund/airplanesmod/wiki/Asphalt-Block)
@@ -15,7 +16,6 @@ All the blocks in our mod:
 * [Gold Coil](https://github.com/Affehund/airplanesmod/wiki/Gold-Coil)
 * [Heater Block](https://github.com/Affehund/airplanesmod/wiki/Heater-Block)
 * [Machine Block](https://github.com/Affehund/airplanesmod/wiki/Machine-Block) 
-* [Parts Builder Block](https://github.com/Affehund/airplanesmod/wiki/Parts-Builder-Block)
 * [Radiator Block](https://github.com/Affehund/airplanesmod/wiki/Radiator-Block)
 * [Steel Block](https://github.com/Affehund/airplanesmod/wiki/Steel-Block)
 * [Tin Block](https://github.com/Affehund/airplanesmod/wiki/Tin-Block)
