@@ -9,6 +9,7 @@ Most of the items are in the oredictionary, especially the materials and the gea
 * Airplanes Wrench
 * Display
 * Fuel
+* Oil
 * Suitcase
 
 2.) Materials:
