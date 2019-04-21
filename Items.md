@@ -28,6 +28,7 @@ Most of the items are in the oredictionary, especially the materials and the gea
 * Steel Rod 
 * Tin Ingot 
 * Tin Nugget 
+
 3.) Technical Items
 * Circuit Boards:
 * CPUs/Processors:
