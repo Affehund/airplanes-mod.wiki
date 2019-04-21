@@ -1,7 +1,7 @@
 ### **Blocks**
 All the blocks in our mod:
 
-* Aluminum Block
+* [Aluminum Block] (https://github.com/Affehund/airplanesmod/wiki/Aluminum-Block)
 * Aluminum Coil 
 * Asphalt Block
 * Bauxite Ore 
