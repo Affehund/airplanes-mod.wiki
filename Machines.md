@@ -1,6 +1,6 @@
 ### **Machines**
 All the machines in our mod:
 
-* Airplanes Builder 
-* Electronics Assembler
-* Refinery
+* [Airplanes Builder](https://github.com/Affehund/airplanesmod/wiki/Airplanes-Builder)  
+* [Electronics Assembler](https://github.com/Affehund/airplanesmod/wiki/Electronics-Assembler) 
+* [Refinery](https://github.com/Affehund/airplanesmod/wiki/Refinery) 
