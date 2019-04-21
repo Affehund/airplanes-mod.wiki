@@ -30,8 +30,8 @@ Most of the items are in the oredictionary, especially the materials and the gea
 * Tin Nugget 
 
 3.) Technical Items
-* Circuit Boards:
-* CPUs/Processors:
+* Circuit Boards
+* CPUs/Processors
 * Gears
 
 
