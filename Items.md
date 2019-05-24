@@ -5,7 +5,6 @@ Most of the items are in the oredictionary, especially the materials and the gea
 
 1.) Tools and other stuff:
 * [Airplane Item](https://github.com/Affehund/airplanesmod/wiki/Airplane-Item) 
-* [Airplanes E-Book](https://github.com/Affehund/airplanesmod/wiki/Airplanes-E-Book) 
 * [Airplanes Hammer](https://github.com/Affehund/airplanesmod/wiki/Hammer)
 * [Airplanes Wrench](https://github.com/Affehund/airplanesmod/wiki/Wrench)
 * [Display](https://github.com/Affehund/airplanesmod/wiki/Display)
