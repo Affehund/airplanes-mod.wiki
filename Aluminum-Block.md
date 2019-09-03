@@ -1,1 +1,1 @@
-Used for crafting or for storage. How you desire.
+Used for crafting or for storage. What you desire.
