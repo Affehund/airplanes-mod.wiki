@@ -1,1 +1,1 @@
-The Aluminum Block:
+Used for crafting or for storage. How you desire.
