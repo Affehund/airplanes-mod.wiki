@@ -2,7 +2,7 @@
 
 **Welcome to our wiki!**
 
-Here you will find many pages of all the stuff in our mod.
+All information on the Airplanes Mod is kept here. Use the lines below to navigate to different categories.
 
 * [Airplanes](https://github.com/Affehund/airplanesmod/wiki/Airplanes)
 * [Blocks](https://github.com/Affehund/airplanesmod/wiki/Blocks)
