@@ -1,3 +1,2 @@
-Welcome to the airplanesmod wiki!
+# Welcome to the Airplanes Mod Wiki!
 
-PS: This page is under construction.
